@@ -12,19 +12,3 @@
     git add -A
     git commit -m 'Initial commit'
 
-## Gems we are using in this project
-[Devise Gem](https://github.com/plataformatec/devise)
-
-## How to get the Gems into your project
-
-open up your Gemfile in a text editor.
-
-    gem 'devise'
-
-then at your command line
-
-    bundle install
-
-Run the devise generator
-
-    rails generate devise User

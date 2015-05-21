@@ -1,0 +1,1 @@
+rails new sign-ups -d postgresql
